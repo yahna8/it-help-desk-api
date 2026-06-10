@@ -121,7 +121,7 @@ it-help-desk-api/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/it-help-desk-api.git
+git clone https://github.com/yahna/it-help-desk-api.git
 cd it-help-desk-api
 ```
 
